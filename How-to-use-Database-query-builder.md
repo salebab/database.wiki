@@ -2,7 +2,6 @@ Here is example of Query builder usage:
 
 `class PostModel 
 { 
-
     /** 
      * @var DBQuery 
      */ 
