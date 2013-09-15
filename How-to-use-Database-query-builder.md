@@ -1,4 +1,4 @@
-Here is example of Query builder usage in application's model:
+Here is example of Query builder usage in application's service:
 
 	class PostFactory
 	{
